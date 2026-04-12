@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="#requirements">Requirements</a> •
+  <a href="#overview">Overview</a> •
   <a href="#instructions">Instructions</a> •
   <a href="#acknowledgments">Acknowledgments</a> •
   <a href="#license">License</a>
